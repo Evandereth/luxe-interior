@@ -12,7 +12,7 @@ export default function App() {
   return (
     <div id="top">
       <Navbar />
-      <main className="pt-[68px] lg:pt-[176px]">
+      <main className="pt-17 lg:pt-44">
         <HeroSlider />
         <Intro />
         <Services />
