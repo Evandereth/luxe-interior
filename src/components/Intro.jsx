@@ -1,0 +1,29 @@
+import useInView from "../hooks/useInView";
+
+const TEXT =
+  "A boutique studio designing warm, layered interiors for homes, hotels and commercial spaces.";
+
+export default function Intro() {
+  const [ref, inView] = useInView({ threshold: 0.4 });
+  const words = TEXT.split(" ");
+
+  return (
+    <section ref={ref} className="px-6 py-24 text-center lg:px-[300px] lg:pb-16 lg:pt-28">
+      <p className="font-serif text-[28px] leading-[1.3] tracking-tight sm:text-4xl lg:text-[40px]">
+        {words.map((w, i) => (
+          <span key={i} className="mr-[0.25em] inline-block overflow-hidden align-bottom">
+            <span
+              className="inline-block transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)]"
+              style={{
+                transform: inView ? "translateY(0)" : "translateY(110%)",
+                transitionDelay: `${i * 55}ms`,
+              }}
+            >
+              {w}
+            </span>
+          </span>
+        ))}
+      </p>
+    </section>
+  );
+}
