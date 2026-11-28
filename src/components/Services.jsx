@@ -11,7 +11,7 @@ export default function Services() {
       <Reveal>
         <h2 className="text-5xl leading-[1.05] lg:text-[64px]">Services</h2>
         <p className="mb-9 mt-6 max-w-sm text-[17px] leading-relaxed text-mute">
-          Four ways we work with you, each led by the same studio and held to the same standard.
+          Some of the many ways we work with you, each led by the same studio and held to the same standard.
         </p>
         <a href="#consultation" className="btn btn-dark">All services</a>
       </Reveal>

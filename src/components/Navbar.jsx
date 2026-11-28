@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { Link, NavLink } from "react-router-dom";
 import { links } from "../data";
 import { logo } from "../imageAssets";
 import { MenuIcon, CloseIcon } from "./Icons";
@@ -6,6 +7,17 @@ import { MenuIcon, CloseIcon } from "./Icons";
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const headerRef = useRef(null);
+
+  // Publish header height so sticky bars and scroll offsets can use it
+  useLayoutEffect(() => {
+    const el = headerRef.current;
+    const set = () => document.documentElement.style.setProperty("--header-h", `${el.offsetHeight}px`);
+    set();
+    const ro = new ResizeObserver(set);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -22,30 +34,31 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
+        ref={headerRef}
+        className={`fixed inset-x-0 top-0 z-50 transition-colors duration-500 ${
           scrolled || open ? "bg-ivory/90 shadow-[0_1px_0_0_var(--color-hair)] backdrop-blur-md" : "bg-ivory"
         }`}
       >
         <div className="relative flex items-center justify-between px-5 py-3 lg:px-10 lg:py-4">
           <span className="hidden text-[13px] tracking-wider text-mute lg:block">Lagos · By appointment</span>
 
-          <a href="#top" aria-label="Élan Luxe Interiors home" className="lg:absolute lg:left-1/2 lg:-translate-x-1/2">
+          <Link to="/" aria-label="Élan Luxe Interiors home" className="lg:absolute lg:left-1/2 lg:-translate-x-1/2">
             <img
               src={logo}
               alt="Élan Luxe Interiors"
               className={`w-auto transition-all duration-500 ${scrolled ? "h-10 lg:h-12" : "h-11 lg:h-[84px]"}`}
             />
-          </a>
+          </Link>
 
-          <a href="#consultation" className="btn btn-dark hidden !px-7 !py-3.5 lg:inline-flex">
+          <Link to="/#consultation" className="btn btn-dark hidden !px-7 !py-3.5 lg:inline-flex">
             Book a Consultation
-          </a>
+          </Link>
 
           <button
             onClick={() => setOpen((o) => !o)}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
-            className="grid h-11 w-11 place-items-center lg:hidden"
+            className="lg:hidden grid h-11 w-11 place-items-center rounded-full border border-hair lg:border-0"
           >
             {open ? <CloseIcon /> : <MenuIcon />}
           </button>
@@ -55,10 +68,16 @@ export default function Navbar() {
           <ul className="flex gap-11 text-[15px] tracking-wide text-ink/80">
             {links.map((l) => (
               <li key={l.label}>
-                <a href={l.href} className="group relative py-1">
+                <NavLink
+                  to={l.to}
+                  end={l.to === "/"}
+                  className={({ isActive }) =>
+                    `group relative py-1 ${isActive && !l.to.includes("#") ? "text-ink" : ""}`
+                  }
+                >
                   {l.label}
                   <span className="absolute inset-x-0 -bottom-0.5 h-px origin-left scale-x-0 bg-bronze transition-transform duration-500 group-hover:scale-x-100" />
-                </a>
+                </NavLink>
               </li>
             ))}
           </ul>
@@ -73,12 +92,9 @@ export default function Navbar() {
       >
         <ul className="flex flex-col gap-2 px-8">
           {links.map((l, i) => (
-            <li
-              key={l.label}
-              className="overflow-hidden border-b border-hair"
-            >
-              <a
-                href={l.href}
+            <li key={l.label} className="overflow-hidden border-b border-hair">
+              <Link
+                to={l.to}
                 onClick={() => setOpen(false)}
                 className="block py-4 font-serif text-4xl transition-all duration-700"
                 style={{
@@ -88,14 +104,14 @@ export default function Navbar() {
                 }}
               >
                 {l.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
         <div className="px-8 pt-10">
-          <a href="#consultation" onClick={() => setOpen(false)} className="btn btn-gold w-full">
+          <Link to="/#consultation" onClick={() => setOpen(false)} className="btn btn-gold w-full">
             Book a Consultation
-          </a>
+          </Link>
         </div>
       </div>
     </>

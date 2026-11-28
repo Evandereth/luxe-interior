@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { sandHouse } from "../imageAssets";
+import { image5 } from "../imageAssets";
 import { CheckIcon } from "./Icons";
 import Reveal from "./Reveal";
 
@@ -47,7 +47,7 @@ export default function Consultation() {
     <section id="consultation" className="px-3 pb-20 sm:px-6 lg:px-20 lg:pb-32">
       <Reveal className="grid overflow-hidden bg-white shadow-[0_40px_90px_-30px_rgba(90,60,30,0.3)] lg:min-h-[760px] lg:grid-cols-2">
         <div className="relative hidden overflow-hidden lg:block">
-          <img src={sandHouse} alt="" className="absolute inset-0 h-full w-full object-cover transition-transform duration-[2500ms] ease-out hover:scale-105" />
+          <img src={image5} alt="" className="absolute inset-0 h-full w-full object-cover transition-transform duration-[2500ms] ease-out hover:scale-105" />
         </div>
 
         <div className="flex flex-col justify-center px-6 py-14 sm:px-12 lg:px-20 lg:py-20">

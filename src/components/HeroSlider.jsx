@@ -73,7 +73,7 @@ export default function HeroSlider() {
           className="animate-fade-up absolute inset-x-4 bottom-5 z-30 bg-ivory/90 p-6 backdrop-blur-md sm:inset-x-auto sm:bottom-8 sm:left-8 sm:w-[440px] lg:bottom-12 lg:left-12 lg:p-9"
         >
           <span className="text-[13px] tracking-[0.08em] text-bronze">
-            FEATURED PROJECT · {String(index + 1).padStart(2, "0")}
+            RECENT PROJECT · {String(index + 1).padStart(2, "0")}
           </span>
           <h2 className="mb-2 mt-2 text-4xl leading-[1.05] lg:text-[44px]">{p.title}</h2>
           <p className="mb-1 text-[15px] text-mute">{p.meta}</p>

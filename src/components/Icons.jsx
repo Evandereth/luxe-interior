@@ -10,6 +10,12 @@ export const ArrowUpRight = (p) => (<svg {...base} {...p}><path d="M7 17L17 7M8 
 export const MenuIcon = (p) => (<svg {...base} {...p}><path d="M4 8h16M4 16h16" /></svg>);
 export const CloseIcon = (p) => (<svg {...base} {...p}><path d="M6 6l12 12M18 6L6 18" /></svg>);
 export const DragIcon = (p) => (<svg {...base} {...p}><path d="M8 7l-5 5 5 5M16 7l5 5-5 5" /></svg>);
+export const WineIcon = (p) => (<svg {...base} {...p}><path d="M8 3h8l-1 7a3 3 0 0 1-6 0L8 3zM12 13v8M9 21h6" /></svg>);
+export const HotelIcon = (p) => (<svg {...base} {...p}><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16M9 21v-4h6v4M9 8h2M13 8h2M9 12h2M13 12h2" /></svg>);
+export const BagIcon = (p) => (<svg {...base} {...p}><path d="M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 0 1 6 0v2" /></svg>);
+export const BriefcaseIcon = (p) => (<svg {...base} {...p}><path d="M4 8h16v11H4zM9 8V6h6v2M4 13h16" /></svg>);
+export const SparkIcon = (p) => (<svg {...base} {...p}><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3zM18 16l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z" /></svg>);
+
 
 export const PlusIcon = ({ open, ...p }) => (
   <svg {...base} width={28} height={28} {...p}>

@@ -4,23 +4,32 @@ import {
   maisonDoree,
   noirLounge,
   sandHouse,
+  image1,
+  image2,
+  image3,
+  image4,
+  image5,
+  residential,
+  furniture,
+  commercial,
+  light
 } from "./imageAssets";
 
 export const links = [
-  { label: "Home", href: "#top" },
-  { label: "Work", href: "#work" },
-  { label: "Services", href: "#services" },
-  { label: "Process", href: "#process" },
-  { label: "Journal", href: "#journal" },
-  { label: "Contact", href: "#consultation" },
+  { label: "Home", to: "/" },
+  { label: "Services", to: "/services" },
+  { label: "Work", to: "/#work" },
+  { label: "Process", to: "/#process" },
+  { label: "Journal", to: "/#journal" },
+  { label: "Contact", to: "/#consultation" },
 ];
 
 export const projects = [
-  { id: 1, title: "The Ivory Residence", meta: "Residential · Lekki, 2026", text: "A calm, light-filled family home in stone, linen and oak.", image: ivoryResidence },
-  { id: 2, title: "Maison Dorée Suite", meta: "Hospitality · Abuja, 2025", text: "A boutique hotel suite layered in soft sage and brushed brass.", image: maisonDoree },
-  { id: 3, title: "Amber Penthouse", meta: "Residential · Victoria Island, 2025", text: "A warm, sculptural penthouse built around evening light.", image: amberPenthouse },
-  { id: 4, title: "Noir Lounge", meta: "Commercial · Ikoyi, 2024", text: "A members' lounge with rich textures and gentle drama.", image: noirLounge },
-  { id: 5, title: "The Sand House", meta: "Residential · Lekki, 2024", text: "A relaxed coastal home in sand, limewash and timber.", image: sandHouse },
+  { id: 1, title: "The Ivory Residence", meta: "Residential · Lekki, 2026", text: "A calm, light-filled family home in stone, linen and oak.", image: image1 },
+  { id: 2, title: "Maison Dorée Suite", meta: "Hospitality · Abuja, 2025", text: "A boutique hotel suite layered in soft sage and brushed brass.", image: image2 },
+  { id: 3, title: "Amber Penthouse", meta: "Residential · Victoria Island, 2025", text: "A warm, sculptural penthouse built around evening light.", image: image3 },
+  { id: 4, title: "Noir Lounge", meta: "Commercial · Ikoyi, 2024", text: "A members' lounge with rich textures and gentle drama.", image: image4 },
+  { id: 5, title: "The Sand House", meta: "Residential · Lekki, 2024", text: "A relaxed coastal home in sand, limewash and timber.", image: image5 },
 ];
 
 export const services = [
@@ -28,25 +37,25 @@ export const services = [
     title: "Residential Design",
     text: "Complete interiors for homes, apartments and villas, shaped around how you actually live.",
     points: ["Concept and material boards", "Space planning and 3D visuals", "Sourcing, build and styling"],
-    image: noirLounge,
+    image: residential,
   },
   {
     title: "Hospitality & Commercial",
     text: "Hotels, lounges and offices designed to feel welcoming, memorable and effortlessly elevated.",
     points: ["Brand-led concept design", "FF&E specification", "On-site project management"],
-    image: maisonDoree,
+    image: commercial,
   },
   {
     title: "Bespoke Furniture",
     text: "Statement pieces made once, for one room, by master craftspeople.",
     points: ["Custom furniture and joinery", "Artisan sourcing", "Fitting and installation"],
-    image: amberPenthouse,
+    image: furniture,
   },
   {
     title: "Lighting & Styling",
     text: "Layered, warm lighting and curated finishing touches that complete the room.",
     points: ["Lighting design schemes", "Art and object curation", "Final styling and handover"],
-    image: sandHouse,
+    image: light,
   },
 ];
 
