@@ -15,8 +15,21 @@ import residential from "./images/residential.jpg"
 import furniture from "./images/furniture.jpg"
 import commercial from "./images/bedroom.jpg"
 import light from "./images/light.jpg"
+import amber from "./images/amber.jpg"
+import aurelia from "./images/aurelia.jpg"
+import bhmag from "./images/bhmag.jpg"
+import ciel from "./images/ciel.jpg"
+import curva from "./images/curva.jpg"
+import elanstudio from "./images/elanstudio.jpg"
+import founder from "./images/founder.jpg"
+import serein from "./images/serein.jpg"
+import sienna from "./images/sienna.jpg"
+import trattoria from "./images/trattoria.jpg"
+
+
 
 export {
+  amber, aurelia, bhmag, ciel, curva, elanstudio, founder, serein, sienna, trattoria,
   amberPenthouse,
   before,
   ivoryResidence,

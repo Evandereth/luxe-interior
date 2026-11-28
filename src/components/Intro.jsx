@@ -1,6 +1,4 @@
 import useInView from "../hooks/useInView";
-import Reveal from "./Reveal";
-
 
 const TEXT =
   "ELAN Luxe Interiors is a Lagos based Luxury Interior Design studio creating sophisticated residential and commercial spaces tailored to each client's lifestyle, vison and atmosphere.";
@@ -26,13 +24,6 @@ export default function Intro() {
           </span>
         ))}
       </p>
-      <Reveal delay={300}>
-        <button className="my-10">
-          <a href="#" className="btn btn-dark">About Us</a>
-        </button>
-      </Reveal>
-      
-      
     </section>
   );
 }

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import { projects } from "../data";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "./Icons";
 
@@ -78,10 +79,10 @@ export default function HeroSlider() {
           <h2 className="mb-2 mt-2 text-4xl leading-[1.05] lg:text-[44px]">{p.title}</h2>
           <p className="mb-1 text-[15px] text-mute">{p.meta}</p>
           <p className="mb-5 text-[15px] leading-relaxed text-mute">{p.text}</p>
-          <a href="#work" className="group inline-flex items-center gap-2 border-b border-bronze/60 pb-1 text-sm tracking-wider text-bronze">
+          <Link to="/portfolio" className="group inline-flex items-center gap-2 border-b border-bronze/60 pb-1 text-sm tracking-wider text-bronze">
             View project
             <ArrowUpRight width={16} height={16} className="transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-          </a>
+          </Link>
         </div>
 
         {/* Counter + thumbnails (desktop) */}

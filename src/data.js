@@ -1,9 +1,4 @@
 import {
-  amberPenthouse,
-  ivoryResidence,
-  maisonDoree,
-  noirLounge,
-  sandHouse,
   image1,
   image2,
   image3,
@@ -17,10 +12,10 @@ import {
 
 export const links = [
   { label: "Home", to: "/" },
+  { label: "About", to: "/about" },
   { label: "Services", to: "/services" },
-  { label: "Work", to: "/#work" },
+  { label: "Portfolio", to: "/portfolio" },
   { label: "Process", to: "/#process" },
-  { label: "Journal", to: "/#journal" },
   { label: "Contact", to: "/#consultation" },
 ];
 

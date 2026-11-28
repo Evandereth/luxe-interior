@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import useInView from "../hooks/useInView";
 import { before, ivoryResidence } from "../imageAssets";
 import { DragIcon } from "./Icons";
@@ -11,7 +12,11 @@ export default function BeforeAfter() {
   const [drag, setDrag] = useState(false);
 
   // Sweep from fully "before" to the middle on first view
-  useEffect(() => { if (inView) setPos(50); }, [inView]);
+  useEffect(() => {
+    if (!inView) return;
+    const frame = window.requestAnimationFrame(() => setPos(50));
+    return () => window.cancelAnimationFrame(frame);
+  }, [inView]);
 
   const move = (x) => {
     const r = wrap.current.getBoundingClientRect();
@@ -24,7 +29,7 @@ export default function BeforeAfter() {
     <section ref={ref} id="journal" className="bg-linen px-3 pb-20 sm:px-6 lg:px-10 lg:pb-28">
       <Reveal className="flex flex-col justify-between gap-6 px-3 pb-10 pt-20 sm:flex-row sm:items-end lg:px-10 lg:pb-12 lg:pt-24">
         <h2 className="text-5xl leading-[1.05] lg:text-[60px]">The transformation</h2>
-        <a href="#work" className="btn btn-outline self-start">See more projects</a>
+        <Link to="/portfolio" className="btn btn-outline self-start">See more projects</Link>
       </Reveal>
 
       <div

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { services } from "../data";
 import { PlusIcon } from "./Icons";
 import Reveal from "./Reveal";
@@ -13,7 +14,7 @@ export default function Services() {
         <p className="mb-9 mt-6 max-w-sm text-[17px] leading-relaxed text-mute">
           Some of the many ways we work with you, each led by the same studio and held to the same standard.
         </p>
-        <a href="#consultation" className="btn btn-dark">All services</a>
+        <Link to="/services" className="btn btn-dark">All services</Link>
       </Reveal>
 
       <Reveal delay={150} className="border-t border-[#cdbfa7]">

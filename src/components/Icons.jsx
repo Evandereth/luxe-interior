@@ -15,6 +15,11 @@ export const HotelIcon = (p) => (<svg {...base} {...p}><path d="M5 21V5a2 2 0 0 
 export const BagIcon = (p) => (<svg {...base} {...p}><path d="M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 0 1 6 0v2" /></svg>);
 export const BriefcaseIcon = (p) => (<svg {...base} {...p}><path d="M4 8h16v11H4zM9 8V6h6v2M4 13h16" /></svg>);
 export const SparkIcon = (p) => (<svg {...base} {...p}><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3zM18 16l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z" /></svg>);
+export const TargetIcon = (p) => (<svg {...base} {...p}><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5.5" /><circle cx="12" cy="12" r="2" /><path d="M12 12l8-8M16 4h4v4" /></svg>);
+export const BulbIcon = (p) => (<svg {...base} {...p}><path d="M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3zM9.5 19h5M10.5 22h3" /></svg>);
+export const HouseIcon = (p) => (<svg {...base} {...p}><path d="M4 11l8-7 8 7v9H4z" /><path d="M10 20v-6h4v6" /></svg>);
+export const LotusIcon = (p) => (<svg {...base} {...p}><path d="M12 20c-4 0-7-3-7-7 4 0 7 3 7 7zM12 20c4 0 7-3 7-7-4 0-7 3-7 7zM12 20c-2.4-3-2.4-9 0-13 2.4 4 2.4 10 0 13z" /></svg>);
+
 
 
 export const PlusIcon = ({ open, ...p }) => (

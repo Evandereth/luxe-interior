@@ -26,6 +26,22 @@
   @keyframes draw {
     to { stroke-dashoffset: 0; }
   }
+
+  /* inside the existing @theme { ... } */
+--animate-marquee: marquee 28s linear infinite;
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+}
+
+@utility text-outline-gold {
+  -webkit-text-stroke: 1px #c99a5e;
+  color: transparent;
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
 }
 
 @utility bg-gold {
